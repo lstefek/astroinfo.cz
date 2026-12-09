@@ -19,7 +19,7 @@ je ale napsaná znovu od základu.
 
 ## Testovací verze
 
-Aplikace je zatím v testování na Google Play. Do testování se přihlásíte a aplikaci stáhnete zde:
+Aplikace je zatím v testování na Google Play. Do testování je přístup pouze na pozvání, zde se přihlásíte a aplikaci stáhnete:
 
 👉 <https://play.google.com/apps/testing/cz.astroinfo.app>
 
